@@ -1,0 +1,133 @@
+* { margin: 0; padding: 0; box-sizing: border-box; }
+
+body {
+  font-family: Poppins, Arial, sans-serif;
+  color: #111;
+  background: #ddd;
+}
+
+.cv {
+  width: 800px;
+  min-height: 1131px;
+  margin: 0 auto;
+  background: #fffffd;
+  display: flex;
+  flex-direction: column;
+}
+
+/* En-tête */
+header {
+  display: flex;
+  align-items: center;
+  height: 293px;
+  border-bottom: 1px solid #222;
+}
+
+.photo {
+  display: block;
+  width: 236px;
+  height: 236px;
+  margin: 0 56px 0 48px;
+  border-radius: 50%;
+  object-fit: cover;
+  background: #ddd;
+}
+
+h1 { font-size: 32px; line-height: 1.45; }
+
+/* Deux colonnes */
+.contenu { display: flex; flex: 1; }
+
+aside {
+  width: 306px;
+  padding: 20px 20px;
+  border-right: 1px solid #222;
+  font-size: 15px;
+}
+
+main {
+  flex: 1;
+  padding: 20px 24px 20px 30px;
+  font-size: 15px;
+}
+
+section { margin-bottom: 36px; }
+
+/* Titres soulignés */
+h2 {
+  font-size: 18px;
+  letter-spacing: 1px;
+  margin-bottom: 18px;
+  text-decoration: underline;
+  text-underline-offset: 6px;
+}
+
+.centre { text-align: center; }
+
+ul { padding-left: 40px; }
+li { margin-bottom: 11px; }
+
+/* Contact */
+.contact { list-style: none; padding-left: 0; }
+.contact li { display: flex; align-items: center; gap: 12px; }
+.contact span { overflow-wrap: anywhere; font-size: 14px; }
+
+.icone {
+  display: block;
+  width: 22px;
+  height: 22px;
+  flex-shrink: 0;
+  background: #ddd;
+}
+
+/* Centres d'intérêt*/
+.interets {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  column-gap: 30px;
+  padding-left: 30px;
+}
+
+aside p { margin: 0 0 14px 20px; }
+
+/* Colonne de droite */
+.profil { text-align: center; line-height: 1.6; }
+.formation { text-align: justify; line-height: 2.2; }
+
+.projets h3 { font-size: 14px; color: #555; margin: 10px 0 6px; }
+.projets p { font-size: 14px; color: #555; padding-left: 14px; }
+
+/* Impression / PDF */
+@page { size: A4; margin: 0; }
+@media print {
+  body { background: none; -webkit-print-color-adjust: exact; print-color-adjust: exact; }
+  .cv { zoom: 0.992; }
+}
+
+/* Case grise tant que src="" est vide (disparaît dès qu'un lien est ajouté) */
+img[src=""] {
+  content: url("data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7");
+}
+
+/* Pied de page */
+.pied {
+  width: 800px;
+  margin: 0 auto;
+  padding: 20px;
+  text-align: center;
+  background: #111;
+}
+
+.pied button {
+  font: 700 15px Poppins, Arial, sans-serif;
+  color: #111;
+  background: #fff;
+  border: none;
+  border-radius: 30px;
+  padding: 12px 32px;
+  cursor: pointer;
+}
+
+.pied button:hover { background: #ddd; }
+
+@media print { .pied { display: none; } }
